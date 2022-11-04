@@ -33,3 +33,9 @@ Once you're happy with the set of surfaces and chemicals, you can update the lib
 The CalcEAdsSet.py script scans all generated PMFs and calculates binding energies for each of these, plus average binding energies and the standard deviation of these, saving all results to a file and comparing to metadynamics if available. 
  
 
+# Are my PMFs reliable?
+* Check the generated figures - this shows the predicted average PMF as a blue line and each individual predicted PMF as a set of translucent black lines. If these are all clustered together then this means that the prediction is stable across different training sets.
+* Check the adsorption energies - again, if these are clustered around the average (low standard deviation from CalcEAdsSet.py) they are likely consistent.
+* Is your chemical/surface close to those in the training set? If so it's likely to be more reliable. Check it against the closest matching pre-existing PMFs.
+* Highly charged surfaces tend to have weaker adsorption due to more strongly adsorbed water. This isn't an iron-cast rule, but tends to be the case. Note that no charged metal surfaces have yet been added to the training set, if you have one of these then running at least one metadynamics simulation is highly advised because this is an odd combination of high vdW interaction and high charge interaction.
+
