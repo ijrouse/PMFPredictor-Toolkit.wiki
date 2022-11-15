@@ -5,6 +5,9 @@ Welcome to the PMFPredictor-Toolkit wiki! This is a work in progress and will be
 The PMFPredictor Toolkit is written almost entirely in Python and presently requires the following libraries: NumPy, SciPy, Tensorflow, Matplotlib, Pandas and Sk-learn, with keras_nlp imported but not presently used. Pre-trained models can be downloaded from the most recent Zenodo repository, currently:
 [10.5281/zenodo.7303624](https://zenodo.org/record/7303624#.Y3NZpb7P2RQ)
 
+One-line install:
+pip3 install keras_nlp matplotlib numpy pandas PySide6 scikit_learn scipy tensorflow tensorflow_probability
+
 
 # Common tasks
 
